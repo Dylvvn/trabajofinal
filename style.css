@@ -1,0 +1,151 @@
+/* ==========================================================================
+   ESTILOS BÁSICOS (Utilizando solo tus propiedades autorizadas)
+   ========================================================================== */
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    /* Márgenes, Padding y Bordes */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* Colores */
+    background-color: #0b0f19; 
+    color: #ffffff;
+    
+    /* Tipografía */
+    font-family: Arial, sans-serif;
+    
+    /* Padding */
+    padding: 40px;
+}
+
+/* CONTENEDOR PRINCIPAL DE LA PÁGINA */
+.main-container {
+    /* Centrado y Márgenes */
+    margin: 0 auto;
+    
+    /* Flexbox y Alineación */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+/* TEXTOS (Títulos, Subtítulos y Párrafos) */
+h1 {
+    /* Tipografía y Colores */
+    font-size: 40px;
+    color: #ffffff;
+}
+
+h2 {
+    /* Tipografía y Colores */
+    font-size: 20px;
+    color: #c5a880;
+}
+
+p.intro {
+    /* Tipografía y Colores */
+    font-size: 16px;
+    color: #a0aec0;
+    
+    /* Centrado */
+    text-align: center;
+}
+
+/* CONTENEDOR DE LAS TARJETAS (Alineación horizontal) */
+.cards-container {
+    /* Flexbox, Alineación y Espaciado hacia los lados */
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+}
+
+/* TARJETA DE PERFUME INDIVIDUAL */
+.perfume-card {
+    /* Colores */
+    background-color: #131926;
+    
+    /* Bordes y Sombras */
+    border: 1px solid #232d42;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+    
+    /* Padding */
+    padding: 20px;
+    
+    /* Flexbox para ordenar el contenido interior de la carta */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+/* CONTENEDOR DE LA IMAGEN */
+.image-box {
+    /* Centrado con Flexbox */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* IMÁGENES */
+img {
+    /* Bordes */
+    border: none;
+}
+
+/* TEXTOS DENTRO DE LA TARJETA */
+h3 {
+    /* Tipografía y Colores */
+    font-size: 22px;
+    color: #ffffff;
+}
+
+.description {
+    /* Tipografía y Colores */
+    font-size: 14px;
+    color: #a0aec0;
+    
+    /* Centrado */
+    text-align: center;
+}
+
+.price {
+    /* Tipografía y Colores */
+    font-size: 18px;
+    color: #c5a880;
+}
+
+/* BOTONES */
+button {
+    /* Colores */
+    background-color: #c5a880;
+    color: #0b0f19;
+    
+    /* Bordes */
+    border: none;
+    
+    /* Padding y Tipografía */
+    padding: 10px 20px;
+    font-weight: bold;
+}
+
+/* PIE DE PÁGINA (Footer) */
+footer {
+    /* Padding */
+    padding: 20px;
+}
+
+footer p {
+    /* Tipografía y Colores */
+    font-size: 13px;
+    color: #718096;
+}
+

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jean Paul Gaultier - Perfumes de Hombre</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="main-navigation">
+        <a href="index1.html" class="nav-link active">Inicio</a>
+        <a href="desarrollador.html" class="nav-link">Sobre el Desarrollador</a>
+    </nav>
+
+    <div class="main-container">
+
+        <h1>Jean Paul Gaultier</h1>
+
+        <h2>The Male Collection</h2>
+
+        <p class="intro">
+            Explora el universo provocativo de Jean Paul Gaultier a través de sus icónicas fragancias masculinas.
+        </p>
+
+        <div class="cards-container">
+
+            <div class="perfume-card">
+                <div class="image-box">
+                    <img src="/jean paul le male.jpg" alt="Jean Paul Gaultier Le Male">
+                </div>
+                <h3>Le Male</h3>
+                <p class="description">El clásico marinero. Fresco, masculino y magnético con notas de lavanda y menta.</p>
+                <p>CLP 180,990</p>
+                <button>Comprar</button>
+            </div>
+
+            <div class="perfume-card">
+                <div class="image-box">
+                    <img src="/jean paul ultramale.jpg" alt="Jean Paul Gaultier Ultra Male">
+                </div>
+                <h3>Ultra Male</h3>
+                <p class="description">Intenso y travieso. Una combinación ultra seductora de pera negra, lavanda y vainilla.</p>
+                <p>CLP 92,990</p>
+                <button>Comprar</button>
+            </div>
+
+            <div class="perfume-card">
+                <div class="image-box">
+                    <img src="/jean paul lebeau.jpg" alt="Jean Paul Gaultier Le Beau">
+                </div>
+                <h3>Le Beau</h3>
+                <p class="description">Un torso esculpido con frescura tropical a base de madera de coco y bergamota.</p>
+                <p>CLP 117,990</p>
+                <button>Comprar</button>
+            </div>
+
+            <div class="perfume-card">
+                <div class="image-box">
+                    <img src="/scandal pour homme.jpg" alt="Jean Paul Gaultier Scandal Pour Homme">
+                </div>
+                <h3>Scandal Homme</h3>
+                <p class="description">Energía elegante y sensual. Un golpe audaz de caramelo dorado, haba tonka y vetiver.</p>
+                <p>CLP106,990</p>
+                <button>Comprar</button>
+            </div>
+
+            <div class="perfume-card">
+                <div class="image-box">
+                    <img src="/le male elixir.jpg" alt="Jean Paul Gaultier Le Male Elixir">
+                </div>
+                <h3>Le Male Elixir</h3>
+                <p class="description">Máxima intensidad. Un fuego adictivo con notas de lavanda, benjuí y vainilla dorada.</p>
+                <p>CLP 123,990</p>
+                <button>Comprar</button>
+            </div>
+
+        </div>
+
+        <footer>
+            <p>© 2026 Fragancias Masculinas Jean Paul Gaultier. Todos los derechos reservados.</p>
+        </footer>
+
+    </div>
+ 
+</body>
+<script>
+// Esperar a que el HTML esté completamente cargado
+document.addEventListener("DOMContentLoaded", () => {
+    
+    const tarjetas = document.querySelectorAll(".perfume-card");
+    const listaPerfumes = [];
+
+    tarjetas.forEach((tarjeta, index) => {
+        const nombre = tarjeta.querySelector("h3").innerText;
+        const descripcion = tarjeta.querySelector(".description").innerText;
+        const rutaImagen = tarjeta.querySelector("img").getAttribute("src");
+
+        listaPerfumes.push({
+            id: index + 1,
+            nombre: nombre,
+            descripcion: descripcion,
+            imagen: rutaImagen
+        });
+    });
+
+    console.log("=== DATOS EXTRAÍDOS DE TU HTML ===");
+    console.table(listaPerfumes); // Muestra los datos en una tabla ordenada
+
+    const botonesComprar = document.querySelectorAll(".perfume-card button");
+    
+    botonesComprar.forEach((boton, index) => {
+        boton.addEventListener("click", () => {
+            const perfumeSeleccionado = listaPerfumes[index];
+            alert(`¡Has añadido ${perfumeSeleccionado.nombre} al carrito! 🛒`);
+        });
+    });
+});
+</script>
+</html>
